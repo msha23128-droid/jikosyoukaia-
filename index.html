@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>自己紹介 — 小林京生（サンプル）</title>
+  <meta name="description" content="シンプルでモダンな自己紹介ページのサンプルです。名前・プロフィール・スキル・連絡先を記載しています。">
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#3b82f6}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Noto Sans JP",Meiryo,Arial; background:linear-gradient(180deg,#071029 0%,var(--bg) 100%);color:#e6eef8;line-height:1.5}
+    .container{max-width:900px;margin:48px auto;padding:24px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));border-radius:16px;padding:28px;box-shadow:0 6px 30px rgba(2,6,23,0.6)}
+    header{display:flex;gap:20px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:14px;flex:0 0 96px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:white}
+    h1{margin:0;font-size:24px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:22px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}}
+    section h2{margin:0 0 8px;font-size:18px}
+    .about{color:#d6e6ff}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-size:13px;color:var(--muted)}
+    .contact{background:rgba(255,255,255,0.02);padding:14px;border-radius:12px}
+    a.button{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    .socials{display:flex;gap:8px;margin-top:8px}
+    .socials a{color:var(--muted);text-decoration:none;font-size:14px}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <header>
+        <div class="avatar">京生</div>
+        <div>
+          <h1>小林京生（こばやし きょうせい）</h1>
+          <p class="lead">システム開発とウェブ制作を中心に活動しているエンジニア／学生のポートフォリオです。新しい技術を学ぶことが好きで、問題解決型の開発を得意としています。</p>
+        </div>
+      </header>
+
+      <div class="grid">
+        <div>
+          <section>
+            <h2>自己紹介</h2>
+            <p class="about">こんにちは。私は〜年にソフトウェア開発に興味を持ち、主にフロントエンド／バックエンド両方の開発に取り組んでいます。チームでの開発経験があり、要件定義からテスト、リリースまで一連の工程に携わりました。現在はWebアプリとスマート農業などの分野に関心があります。</p>
+          </section>
+
+          <section style="margin-top:18px">
+            <h2>スキル</h2>
+            <div class="skills">
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Python</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Git</span>
+            </div>
+          </section>
+
+          <section style="margin-top:18px">
+            <h2>実績（例）</h2>
+            <ul>
+              <li>学内プロジェクトでの販売管理システムの開発（フロント＋API）</li>
+              <li>スマート農業向けデータ可視化ダッシュボードのプロトタイプ作成</li>
+              <li>オープンソースライブラリへのコントリビュート</li>
+            </ul>
+          </section>
+        </div>
+
+        <aside>
+          <div class="contact">
+            <h2>連絡先</h2>
+            <p>メール: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+            <p>電話（任意）: 090-0000-0000</p>
+            <div style="margin-top:12px"><a class="button" href="#contact">お問い合わせ</a></div>
+
+            <div class="socials">
+              <a href="#">GitHub</a>
+              <a href="#">LinkedIn</a>
+              <a href="#">Twitter</a>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;text-align:center;color:var(--muted)">
+            <small>ダウンロード: <a href="#">履歴書（PDF）</a></small>
+          </div>
+        </aside>
+      </div>
+
+      <footer>
+        このページはサンプルです。テキストや色、レイアウトは自由に編集してください。
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
